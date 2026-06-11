@@ -2,7 +2,7 @@
   "category": "News",
   "categorySlug": "news",
   "leaderboardUrl": "https://substack.com/leaderboard/news",
-  "generatedAt": "2026-06-10T14:28:53.097Z",
+  "generatedAt": "2026-06-11T14:42:20.495Z",
   "source": "live",
   "count": 100,
   "notes": {
@@ -26,7 +26,7 @@
       "author": "State of the Day",
       "publicationName": "State of the Day",
       "url": "https://stateoftheday.us",
-      "freeSubscribers": 504000,
+      "freeSubscribers": 503000,
       "bestsellerTier": 1,
       "paidBadge": "100+",
       "paidDetail": "Hundreds of paid subscribers",
@@ -81,7 +81,7 @@
       "author": "American Media",
       "publicationName": "The Newsroom",
       "url": "https://www.newsroomtake.com",
-      "freeSubscribers": 163000,
+      "freeSubscribers": 168000,
       "bestsellerTier": 0,
       "paidBadge": "10+",
       "paidDetail": "Launched 10 months ago",
@@ -100,17 +100,6 @@
     },
     {
       "rank": 9,
-      "author": "Daily Headlines",
-      "publicationName": "Daily Headlines",
-      "url": "https://dailyheadlines.substack.com",
-      "freeSubscribers": 214000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched 2 months ago",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 10,
       "author": "Scott Dworkin",
       "publicationName": "The Dworkin Report",
       "url": "https://www.dworkinsubstack.com",
@@ -121,18 +110,18 @@
       "paidEstimate": 10000
     },
     {
-      "rank": 11,
-      "author": "RocaNews",
-      "publicationName": "RocaNews",
-      "url": "https://rocanews.substack.com",
-      "freeSubscribers": 273000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
+      "rank": 10,
+      "author": "Daily Headlines",
+      "publicationName": "Daily Headlines",
+      "url": "https://dailyheadlines.substack.com",
+      "freeSubscribers": 214000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched 2 months ago",
+      "paidEstimate": 0
     },
     {
-      "rank": 12,
+      "rank": 11,
       "author": "The New Statesman",
       "publicationName": "The Saturday Read",
       "url": "https://saturdayread.substack.com",
@@ -141,6 +130,17 @@
       "paidBadge": "—",
       "paidDetail": "Launched 3 years ago",
       "paidEstimate": 0
+    },
+    {
+      "rank": 12,
+      "author": "RocaNews",
+      "publicationName": "RocaNews",
+      "url": "https://rocanews.substack.com",
+      "freeSubscribers": 273000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
       "rank": 13,
@@ -158,7 +158,7 @@
       "author": "Katie Couric Media",
       "publicationName": "Katie Couric",
       "url": "https://katiecouric.substack.com",
-      "freeSubscribers": 139000,
+      "freeSubscribers": 140000,
       "bestsellerTier": 2,
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
@@ -224,7 +224,7 @@
       "author": "Andrew Weissmann",
       "publicationName": "Behind The Headlines",
       "url": "https://weissmann.substack.com",
-      "freeSubscribers": 113000,
+      "freeSubscribers": 112000,
       "bestsellerTier": 2,
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
@@ -232,10 +232,10 @@
     },
     {
       "rank": 21,
-      "author": "Bill Bishop",
-      "publicationName": "Sinocism",
-      "url": "https://sinocism.com",
-      "freeSubscribers": 426000,
+      "author": "Steve Vladeck",
+      "publicationName": "One First",
+      "url": "https://www.stevevladeck.com",
+      "freeSubscribers": 108000,
       "bestsellerTier": 2,
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
@@ -243,10 +243,10 @@
     },
     {
       "rank": 22,
-      "author": "Steve Vladeck",
-      "publicationName": "One First",
-      "url": "https://www.stevevladeck.com",
-      "freeSubscribers": 108000,
+      "author": "Bill Bishop",
+      "publicationName": "Sinocism",
+      "url": "https://sinocism.com",
+      "freeSubscribers": 426000,
       "bestsellerTier": 2,
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
@@ -265,14 +265,14 @@
     },
     {
       "rank": 24,
-      "author": "Angus Hervey",
-      "publicationName": "Fix The News",
-      "url": "https://fixthenews.com",
-      "freeSubscribers": 77000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
+      "author": "Central Jersey Newswire",
+      "publicationName": "Central Jersey Newswire",
+      "url": "https://www.centraljerseywire.com",
+      "freeSubscribers": 160000,
+      "bestsellerTier": 0,
+      "paidBadge": "10+",
+      "paidDetail": "Launched 3 years ago",
+      "paidEstimate": 10
     },
     {
       "rank": 25,
@@ -287,14 +287,14 @@
     },
     {
       "rank": 26,
-      "author": "Central Jersey Newswire",
-      "publicationName": "Central Jersey Newswire",
-      "url": "https://www.centraljerseywire.com",
-      "freeSubscribers": 161000,
-      "bestsellerTier": 0,
-      "paidBadge": "10+",
-      "paidDetail": "Launched 3 years ago",
-      "paidEstimate": 10
+      "author": "Angus Hervey",
+      "publicationName": "Fix The News",
+      "url": "https://fixthenews.com",
+      "freeSubscribers": 77000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
       "rank": 27,
@@ -320,17 +320,6 @@
     },
     {
       "rank": 29,
-      "author": "Terry Moran",
-      "publicationName": "Real Patriotism with Terry Moran",
-      "url": "https://terrymoran.substack.com",
-      "freeSubscribers": 109000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Launched a year ago",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 30,
       "author": "Glenn Kirschner",
       "publicationName": "Glenn Kirschner",
       "url": "https://glennkirschner.substack.com",
@@ -338,6 +327,17 @@
       "bestsellerTier": 2,
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
+    },
+    {
+      "rank": 30,
+      "author": "Terry Moran",
+      "publicationName": "Real Patriotism with Terry Moran",
+      "url": "https://terrymoran.substack.com",
+      "freeSubscribers": 109000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Launched a year ago",
       "paidEstimate": 1000
     },
     {
@@ -368,10 +368,10 @@
       "publicationName": "Alternet America",
       "url": "https://www.alternetamerica.com",
       "freeSubscribers": 67000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
       "rank": 34,
@@ -419,17 +419,6 @@
     },
     {
       "rank": 38,
-      "author": "Julie k Brown",
-      "publicationName": "The Epstein Files by Julie K. Brown",
-      "url": "https://jkbjournalist.substack.com",
-      "freeSubscribers": 0,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 39,
       "author": "WorldTempus Family",
       "publicationName": "WorldTempus",
       "url": "https://worldtempus.substack.com",
@@ -438,6 +427,17 @@
       "paidBadge": "—",
       "paidDetail": "Launched 2 years ago",
       "paidEstimate": 0
+    },
+    {
+      "rank": 39,
+      "author": "Julie k Brown",
+      "publicationName": "The Epstein Files by Julie K. Brown",
+      "url": "https://jkbjournalist.substack.com",
+      "freeSubscribers": 0,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "",
+      "paidEstimate": 1000
     },
     {
       "rank": 40,
@@ -507,17 +507,6 @@
     },
     {
       "rank": 46,
-      "author": "John Ellis",
-      "publicationName": "News Items",
-      "url": "https://substack.news-items.com",
-      "freeSubscribers": 45000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 47,
       "author": "Michael East",
       "publicationName": "Front Page Detectives",
       "url": "https://frontpagedetectivesonline.substack.com",
@@ -528,7 +517,7 @@
       "paidEstimate": 10
     },
     {
-      "rank": 48,
+      "rank": 47,
       "author": "CT Capitol Dispatch",
       "publicationName": "CT Capitol Dispatch",
       "url": "https://capitoldispatch.substack.com",
@@ -539,18 +528,18 @@
       "paidEstimate": 0
     },
     {
-      "rank": 49,
-      "author": "Philip DeFranco",
-      "publicationName": "DeFranco Daily",
-      "url": "https://www.philipdefranco.com",
-      "freeSubscribers": 46000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
+      "rank": 48,
+      "author": "John Ellis",
+      "publicationName": "News Items",
+      "url": "https://substack.news-items.com",
+      "freeSubscribers": 45000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
-      "rank": 50,
+      "rank": 49,
       "author": "Sam Cooper",
       "publicationName": "The Bureau",
       "url": "https://www.thebureau.news",
@@ -559,6 +548,17 @@
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
       "paidEstimate": 1000
+    },
+    {
+      "rank": 50,
+      "author": "Philip DeFranco",
+      "publicationName": "DeFranco Daily",
+      "url": "https://www.philipdefranco.com",
+      "freeSubscribers": 46000,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "Hundreds of paid subscribers",
+      "paidEstimate": 100
     },
     {
       "rank": 51,
@@ -598,7 +598,7 @@
       "author": "Innovation Green World",
       "publicationName": "Innovation Green World",
       "url": "https://innovationgreenworld.substack.com",
-      "freeSubscribers": 159000,
+      "freeSubscribers": 158000,
       "bestsellerTier": 0,
       "paidBadge": "1+",
       "paidDetail": "Launched 2 years ago",
@@ -606,17 +606,6 @@
     },
     {
       "rank": 55,
-      "author": "Rekto News",
-      "publicationName": "Rekto News",
-      "url": "https://rekto.substack.com",
-      "freeSubscribers": 74000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched 2 years ago",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 56,
       "author": "Venture Daily Digest",
       "publicationName": "Venture Daily Digest",
       "url": "https://www.venturedailydigest.com",
@@ -624,6 +613,17 @@
       "bestsellerTier": 0,
       "paidBadge": "—",
       "paidDetail": "",
+      "paidEstimate": 0
+    },
+    {
+      "rank": 56,
+      "author": "Rekto News",
+      "publicationName": "Rekto News",
+      "url": "https://rekto.substack.com",
+      "freeSubscribers": 74000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched 2 years ago",
       "paidEstimate": 0
     },
     {
@@ -683,28 +683,6 @@
     },
     {
       "rank": 62,
-      "author": "Matthieu",
-      "publicationName": "La Newsletter de CrowdBunker",
-      "url": "https://crowdbunker.substack.com",
-      "freeSubscribers": 145000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
-    },
-    {
-      "rank": 63,
-      "author": "Sukumar Ranganathan",
-      "publicationName": "What's On My Mind",
-      "url": "https://hted.substack.com",
-      "freeSubscribers": 61000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched 9 months ago",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 64,
       "author": "Chris Cillizza",
       "publicationName": "So What",
       "url": "https://chriscillizza.substack.com",
@@ -715,29 +693,40 @@
       "paidEstimate": 1000
     },
     {
-      "rank": 65,
-      "author": "Lewis Goodall",
-      "publicationName": "Goodall and Good Luck",
-      "url": "https://goodallandgoodluck.substack.com",
-      "freeSubscribers": 29000,
+      "rank": 63,
+      "author": "Matthieu",
+      "publicationName": "La Newsletter de CrowdBunker",
+      "url": "https://crowdbunker.substack.com",
+      "freeSubscribers": 145000,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "Hundreds of paid subscribers",
+      "paidEstimate": 100
+    },
+    {
+      "rank": 64,
+      "author": "Climate Change and You",
+      "publicationName": "Climate Change and You",
+      "url": "https://climatemint.substack.com",
+      "freeSubscribers": 93000,
       "bestsellerTier": 0,
       "paidBadge": "—",
       "paidDetail": "Launched a year ago",
       "paidEstimate": 0
     },
     {
-      "rank": 66,
-      "author": "Zev Shalev",
-      "publicationName": "Narativ with Zev Shalev ",
-      "url": "https://www.narativ.org",
-      "freeSubscribers": 28000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
+      "rank": 65,
+      "author": "Sukumar Ranganathan",
+      "publicationName": "What's On My Mind",
+      "url": "https://hted.substack.com",
+      "freeSubscribers": 61000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched 9 months ago",
+      "paidEstimate": 0
     },
     {
-      "rank": 67,
+      "rank": 66,
       "author": "RealAmericasVoice",
       "publicationName": "Real America's Voice",
       "url": "https://realamericasvoice.substack.com",
@@ -748,7 +737,29 @@
       "paidEstimate": 100
     },
     {
+      "rank": 67,
+      "author": "Zev Shalev",
+      "publicationName": "Narativ with Zev Shalev ",
+      "url": "https://www.narativ.org",
+      "freeSubscribers": 28000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
+    },
+    {
       "rank": 68,
+      "author": "Lewis Goodall",
+      "publicationName": "Goodall and Good Luck",
+      "url": "https://goodallandgoodluck.substack.com",
+      "freeSubscribers": 29000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched a year ago",
+      "paidEstimate": 0
+    },
+    {
+      "rank": 69,
       "author": "Byline Times",
       "publicationName": "Byline Times",
       "url": "https://www.bylinesupplement.com",
@@ -759,7 +770,7 @@
       "paidEstimate": 100
     },
     {
-      "rank": 69,
+      "rank": 70,
       "author": "Stefano Feltri",
       "publicationName": "Appunti - di Stefano Feltri ",
       "url": "https://appunti.substack.com",
@@ -770,18 +781,18 @@
       "paidEstimate": 1000
     },
     {
-      "rank": 70,
-      "author": "Project Salt Box",
-      "publicationName": "Project Salt Box",
-      "url": "https://www.projectsaltbox.com",
-      "freeSubscribers": 29000,
+      "rank": 71,
+      "author": "VICE News",
+      "publicationName": "VICE News",
+      "url": "https://www.vicenews.com",
+      "freeSubscribers": 0,
       "bestsellerTier": 0,
-      "paidBadge": "1+",
-      "paidDetail": "Launched 6 months ago",
-      "paidEstimate": 1
+      "paidBadge": "—",
+      "paidDetail": "",
+      "paidEstimate": 0
     },
     {
-      "rank": 71,
+      "rank": 72,
       "author": "Walter Hickey",
       "publicationName": "Numlock News",
       "url": "https://www.numlock.com",
@@ -790,17 +801,6 @@
       "paidBadge": "1K+",
       "paidDetail": "",
       "paidEstimate": 1000
-    },
-    {
-      "rank": 72,
-      "author": "Paulo Figueiredo",
-      "publicationName": "Paulo Figueiredo Show - Newsletter",
-      "url": "https://realpfigueiredo.substack.com",
-      "freeSubscribers": 75000,
-      "bestsellerTier": 0,
-      "paidBadge": "10+",
-      "paidDetail": "Launched 2 years ago",
-      "paidEstimate": 10
     },
     {
       "rank": 73,
@@ -815,17 +815,28 @@
     },
     {
       "rank": 74,
-      "author": "Dan Wootton",
-      "publicationName": "Dan Wootton Outspoken",
-      "url": "https://www.danwoottonoutspoken.com",
-      "freeSubscribers": 65000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
+      "author": "Project Salt Box",
+      "publicationName": "Project Salt Box",
+      "url": "https://www.projectsaltbox.com",
+      "freeSubscribers": 29000,
+      "bestsellerTier": 0,
+      "paidBadge": "1+",
+      "paidDetail": "Launched 6 months ago",
+      "paidEstimate": 1
     },
     {
       "rank": 75,
+      "author": "Paulo Figueiredo",
+      "publicationName": "Paulo Figueiredo Show - Newsletter",
+      "url": "https://realpfigueiredo.substack.com",
+      "freeSubscribers": 75000,
+      "bestsellerTier": 0,
+      "paidBadge": "10+",
+      "paidDetail": "Launched 2 years ago",
+      "paidEstimate": 10
+    },
+    {
+      "rank": 76,
       "author": "Lawfare",
       "publicationName": "Lawfare",
       "url": "https://lawfare.substack.com",
@@ -836,7 +847,18 @@
       "paidEstimate": 100
     },
     {
-      "rank": 76,
+      "rank": 77,
+      "author": "Dan Wootton",
+      "publicationName": "Dan Wootton Outspoken",
+      "url": "https://www.danwoottonoutspoken.com",
+      "freeSubscribers": 65000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
+    },
+    {
+      "rank": 78,
       "author": "Richard Luthmann",
       "publicationName": "This is For Real.",
       "url": "https://luthmann.substack.com",
@@ -847,7 +869,7 @@
       "paidEstimate": 10
     },
     {
-      "rank": 77,
+      "rank": 79,
       "author": "Joshua Rozenberg",
       "publicationName": "A Lawyer Writes",
       "url": "https://rozenberg.substack.com",
@@ -858,40 +880,7 @@
       "paidEstimate": 1000
     },
     {
-      "rank": 78,
-      "author": "Climate Change and You",
-      "publicationName": "Climate Change and You",
-      "url": "https://climatemint.substack.com",
-      "freeSubscribers": 93000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched a year ago",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 79,
-      "author": "SugarRhi~",
-      "publicationName": "SugarRhi~",
-      "url": "https://sugarrhi.substack.com",
-      "freeSubscribers": 28000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
-    },
-    {
       "rank": 80,
-      "author": "VICE News",
-      "publicationName": "VICE News",
-      "url": "https://www.vicenews.com",
-      "freeSubscribers": 0,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 81,
       "author": "Distill Social",
       "publicationName": "Distill Social",
       "url": "https://distillsocial.substack.com",
@@ -902,7 +891,7 @@
       "paidEstimate": 100
     },
     {
-      "rank": 82,
+      "rank": 81,
       "author": "Getting Better Foundation",
       "publicationName": "Getting Better News",
       "url": "https://newsletter.gettingbetterfoundation.org",
@@ -913,18 +902,18 @@
       "paidEstimate": 0
     },
     {
-      "rank": 83,
-      "author": "John Dickerson",
-      "publicationName": "John Dickerson",
-      "url": "https://www.johndickerson.com",
-      "freeSubscribers": 19000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
+      "rank": 82,
+      "author": "SugarRhi~",
+      "publicationName": "SugarRhi~",
+      "url": "https://sugarrhi.substack.com",
+      "freeSubscribers": 28000,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "Hundreds of paid subscribers",
+      "paidEstimate": 100
     },
     {
-      "rank": 84,
+      "rank": 83,
       "author": "Sarah Westall",
       "publicationName": "Business Game Changers with Sarah Westall",
       "url": "https://sarahwestall.substack.com",
@@ -933,6 +922,17 @@
       "paidBadge": "100+",
       "paidDetail": "Hundreds of paid subscribers",
       "paidEstimate": 100
+    },
+    {
+      "rank": 84,
+      "author": "John Dickerson",
+      "publicationName": "John Dickerson",
+      "url": "https://www.johndickerson.com",
+      "freeSubscribers": 19000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
       "rank": 85,
@@ -958,28 +958,17 @@
     },
     {
       "rank": 87,
-      "author": "Eddie Hernandez",
-      "publicationName": "Eddie’s List: San Francisco Bay Area Events, News This Week",
-      "url": "https://www.eddies-list.com",
-      "freeSubscribers": 28000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
+      "author": "Andy Ngo",
+      "publicationName": "Ngo Comment",
+      "url": "https://www.ngocomment.com",
+      "freeSubscribers": 29000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
     },
     {
       "rank": 88,
-      "author": "Channel 4 News",
-      "publicationName": "Channel 4 News",
-      "url": "https://channel4news.substack.com",
-      "freeSubscribers": 23000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched a year ago",
-      "paidEstimate": 0
-    },
-    {
-      "rank": 89,
       "author": "Former Lawman",
       "publicationName": "Former Lawman",
       "url": "https://formerlawman.substack.com",
@@ -988,6 +977,17 @@
       "paidBadge": "1+",
       "paidDetail": "Launched 4 months ago",
       "paidEstimate": 1
+    },
+    {
+      "rank": 89,
+      "author": "Channel 4 News",
+      "publicationName": "Channel 4 News",
+      "url": "https://channel4news.substack.com",
+      "freeSubscribers": 23000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched a year ago",
+      "paidEstimate": 0
     },
     {
       "rank": 90,
@@ -1002,17 +1002,6 @@
     },
     {
       "rank": 91,
-      "author": "Andy Ngo",
-      "publicationName": "Ngo Comment",
-      "url": "https://www.ngocomment.com",
-      "freeSubscribers": 29000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 92,
       "author": "Dominic Ponsford",
       "publicationName": "Press Gazette",
       "url": "https://pressgazette.substack.com",
@@ -1023,51 +1012,7 @@
       "paidEstimate": 0
     },
     {
-      "rank": 93,
-      "author": "Eve Barlow",
-      "publicationName": "Blacklisted",
-      "url": "https://evebarlow.com",
-      "freeSubscribers": 21000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 94,
-      "author": "The Robinson Report",
-      "publicationName": "The Robinson Report",
-      "url": "https://robinsonreport.substack.com",
-      "freeSubscribers": 26000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 95,
-      "author": "Michael Harriot",
-      "publicationName": "ContrabandCamp",
-      "url": "https://www.contrabandcamp.com",
-      "freeSubscribers": 0,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": 96,
-      "author": "Brian Lilley",
-      "publicationName": "Brian Lilley",
-      "url": "https://www.brianlilley.com",
-      "freeSubscribers": 17000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
-    },
-    {
-      "rank": 97,
+      "rank": 92,
       "author": "International News",
       "publicationName": "International News",
       "url": "https://internanews.substack.com",
@@ -1078,18 +1023,40 @@
       "paidEstimate": 1
     },
     {
-      "rank": 98,
-      "author": "Senator Babet",
-      "publicationName": "Let's Talk About It",
-      "url": "https://news.senatorbabet.com.au",
-      "freeSubscribers": 46000,
-      "bestsellerTier": 0,
-      "paidBadge": "—",
-      "paidDetail": "Launched a year ago",
-      "paidEstimate": 0
+      "rank": 93,
+      "author": "Eddie Hernandez",
+      "publicationName": "Eddie’s List: San Francisco Bay Area Events, News This Week",
+      "url": "https://www.eddies-list.com",
+      "freeSubscribers": 28000,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "Hundreds of paid subscribers",
+      "paidEstimate": 100
     },
     {
-      "rank": 99,
+      "rank": 94,
+      "author": "Eve Barlow",
+      "publicationName": "Blacklisted",
+      "url": "https://evebarlow.com",
+      "freeSubscribers": 21000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
+    },
+    {
+      "rank": 95,
+      "author": "The Robinson Report",
+      "publicationName": "The Robinson Report",
+      "url": "https://robinsonreport.substack.com",
+      "freeSubscribers": 26000,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "Thousands of paid subscribers",
+      "paidEstimate": 1000
+    },
+    {
+      "rank": 96,
       "author": "Will Media",
       "publicationName": "The Talk",
       "url": "https://thetalkwillmedia.substack.com",
@@ -1097,6 +1064,39 @@
       "bestsellerTier": 0,
       "paidBadge": "—",
       "paidDetail": "Launched a month ago",
+      "paidEstimate": 0
+    },
+    {
+      "rank": 97,
+      "author": "Michael Harriot",
+      "publicationName": "ContrabandCamp",
+      "url": "https://www.contrabandcamp.com",
+      "freeSubscribers": 0,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "",
+      "paidEstimate": 1000
+    },
+    {
+      "rank": 98,
+      "author": "Brian Lilley",
+      "publicationName": "Brian Lilley",
+      "url": "https://www.brianlilley.com",
+      "freeSubscribers": 17000,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "Hundreds of paid subscribers",
+      "paidEstimate": 100
+    },
+    {
+      "rank": 99,
+      "author": "Senator Babet",
+      "publicationName": "Let's Talk About It",
+      "url": "https://news.senatorbabet.com.au",
+      "freeSubscribers": 46000,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "Launched a year ago",
       "paidEstimate": 0
     },
     {
