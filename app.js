@@ -103,14 +103,14 @@
 
   function compare(a, b) {
     const k = state.sortKey;
-    // Growth: rows without data (N/A) always sort to the bottom.
-    if (k === "growth") {
-      const an = a.growth == null;
-      const bn = b.growth == null;
+    // Growth & Substack Rank: rows without a value (N/A) always sort to the bottom.
+    if (k === "growth" || k === "rank") {
+      const an = a[k] == null;
+      const bn = b[k] == null;
       if (an && bn) return 0;
       if (an) return 1;
       if (bn) return -1;
-      return (a.growth - b.growth) * state.sortDir;
+      return (a[k] - b[k]) * state.sortDir;
     }
     let va = a[k];
     let vb = b[k];
@@ -137,14 +137,15 @@
 
     els.rows.innerHTML = list
       .map((p) => {
-        const rankClass = p.rank <= 3 ? `rank rank-${p.rank}` : "rank";
+        const rankClass = p.rank != null && p.rank <= 3 ? `rank rank-${p.rank}` : "rank";
+        const rankCell = p.rank == null ? '<span class="na">N/A</span>' : `<span class="${rankClass}">${p.rank}</span>`;
         const linkUrl = p.linkUrl || p.url;
         const host = hostFromUrl(linkUrl);
         const link = linkUrl
           ? `<a class="pub-link" href="${escapeHTML(linkUrl)}" target="_blank" rel="noopener">${escapeHTML(host)}</a>`
           : '<span class="na">N/A</span>';
         return `<tr>
-          <td class="num" data-label="Substack Rank"><span class="${rankClass}">${p.rank}</span></td>
+          <td class="num" data-label="Substack Rank">${rankCell}</td>
           <td data-label="Author">${escapeHTML(p.author)}</td>
           <td data-label="Publication" class="pub-name">${escapeHTML(p.publicationName)}</td>
           <td data-label="Lean">${leanHTML(p)}</td>

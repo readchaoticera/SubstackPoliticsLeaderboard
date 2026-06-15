@@ -188,18 +188,22 @@ function normalizePublication(pub, fallbackRank) {
   };
 }
 
-async function fetchCategory({ slug, label, match }, limit = DEFAULT_LIMIT) {
-  const goal = Number.isFinite(limit) ? String(limit) : "all";
-  process.stdout.write(`\n→ ${label} (${slug}) — target: ${goal}\n`);
-  const categoryId = await resolveCategoryId(match);
-  process.stdout.write(`   category id: ${categoryId}\n`);
+// Normalize a URL for de-duplicating across feeds.
+function normKey(u) {
+  return String(u || "")
+    .toLowerCase()
+    .replace(/^https?:\/\//, "")
+    .replace(/^www\./, "")
+    .replace(/\/+$/, "");
+}
 
+// Page through one ranking feed (type = "all" | "paid" | ...) up to `limit`.
+async function fetchFeed(categoryId, type, limit) {
   const collected = [];
   const seen = new Set();
   let page = 0;
   while (collected.length < limit && page < MAX_PAGES) {
-    const url = `${API_BASE}/category/public/${categoryId}/all?page=${page}`;
-    const data = await getJSON(url);
+    const data = await getJSON(`${API_BASE}/category/public/${categoryId}/${type}?page=${page}`);
     const pubs = Array.isArray(data) ? data : data.publications || [];
     if (pubs.length === 0) break;
     for (const pub of pubs) {
@@ -210,19 +214,58 @@ async function fetchCategory({ slug, label, match }, limit = DEFAULT_LIMIT) {
       collected.push(norm);
       if (collected.length >= limit) break;
     }
-    process.stdout.write(`   page ${page}: ${collected.length}/${goal}\n`);
     const more = Array.isArray(data) ? pubs.length === PAGE_SIZE : data.more;
-    if (!more) {
-      process.stdout.write(`   (end of category reached)\n`);
-      break;
-    }
+    if (!more) break;
     page += 1;
   }
-
-  // Re-rank sequentially in case the API ranks were sparse/missing.
   collected.forEach((p, i) => {
     if (!Number.isFinite(p.rank) || p.rank <= 0) p.rank = i + 1;
   });
+  return collected;
+}
+
+async function fetchCategory({ slug, label, match }, limit = DEFAULT_LIMIT) {
+  const goal = Number.isFinite(limit) ? String(limit) : "all";
+  process.stdout.write(`\n→ ${label} (${slug}) — target: ${goal}\n`);
+  const categoryId = await resolveCategoryId(match);
+  process.stdout.write(`   category id: ${categoryId}\n`);
+
+  // Primary feed: the full category list. Position here = the "Substack Rank".
+  const allPubs = await fetchFeed(categoryId, "all", limit);
+  process.stdout.write(`   /all feed: ${allPubs.length}\n`);
+
+  // Paid bestsellers feed: pulls in big publications missing from /all.
+  let best = [];
+  for (const t of ["paid", "bestsellers"]) {
+    try {
+      best = await fetchFeed(categoryId, t, limit);
+      process.stdout.write(`   /${t} feed: ${best.length}\n`);
+      break;
+    } catch (e) {
+      process.stdout.write(`   (/${t} feed unavailable: ${e.message})\n`);
+    }
+  }
+
+  // Merge: /all entries keep their rank; bestseller-only entries get rank=null.
+  const byKey = new Map();
+  for (const p of allPubs) byKey.set(normKey(p.url) || p.publicationName, p);
+  let added = 0;
+  for (const p of best) {
+    const key = normKey(p.url) || p.publicationName;
+    if (!byKey.has(key)) {
+      p.rank = null;
+      byKey.set(key, p);
+      added += 1;
+    }
+  }
+
+  // Keep the top N by total subscribers (additions only stay if they make the cut).
+  const collected = [...byKey.values()]
+    .sort((a, b) => (b.freeSubscribers || 0) - (a.freeSubscribers || 0))
+    .slice(0, Number.isFinite(limit) ? limit : byKey.size);
+  process.stdout.write(
+    `   merged ${added} bestseller addition(s); kept top ${collected.length} by total subs\n`
+  );
 
   const out = {
     category: label,
