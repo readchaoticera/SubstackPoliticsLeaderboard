@@ -126,7 +126,6 @@
     "https://www.narativ.org": "left",
     "https://realamericasvoice.substack.com": "right",
     "https://www.bylinesupplement.com": "left",
-    "https://realpfigueiredo.substack.com": "right",
     "https://thedailybeast.substack.com": "left",
     "https://www.danwoottonoutspoken.com": "right",
     "https://www.vicenews.com": "left",
@@ -316,6 +315,8 @@
     "https://www.kanekoa.news": "right",
     "https://www.dossier.today": "right",
     "https://afnewsofficial.substack.com": "right",
-    "https://www.thepoliticalvise.com": "right"
+    "https://www.thepoliticalvise.com": "right",
+    "https://openthebooks.substack.com": "right",
+    "https://theprogressnetwork.substack.com": "left"
   }
 }
