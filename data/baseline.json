@@ -3,8 +3,8 @@
   "asOf": "2025-06-10",
   "baselines": {
     "https://heathercoxrichardson.substack.com": 2500000,
-    "https://www.thefp.com": 1250000,
     "https://robertreich.substack.com": 1000000,
+    "https://www.michaelmoore.com": 834000,
     "https://www.thebulwark.com": 826000,
     "https://www.meidasplus.com": 702000,
     "https://joycevance.substack.com": 629000,
@@ -40,7 +40,6 @@
     "https://underthedesknews.substack.com": 151000,
     "https://chopwoodcarrywaterdailyactions.substack.com": 147000,
     "https://www.libsoftiktok.com": 138000,
-    "https://www.thealtmedia.com": 136000,
     "https://www.thegodshow.com": 133000,
     "https://defendingtherepublic.substack.com": 125000,
     "https://www.erininthemorning.com": 122000,
@@ -56,7 +55,6 @@
     "https://jesspiper.substack.com": 78000,
     "https://www.muellershewrote.com": 78000,
     "https://www.lawdork.com": 71000,
-    "https://ewerickson.substack.com": 64000,
     "https://www.joshbarro.com": 60000,
     "https://www.wakeuptopolitics.com": 59000,
     "https://www.the-downballot.com": 58000,
@@ -66,6 +64,7 @@
     "https://therealmichaelcohen.substack.com": 54000,
     "https://sarahkendzior.substack.com": 53000,
     "https://thom.tv": 52000,
+    "https://www.leefang.com": 51000,
     "https://www.usefulidiotspodcast.com": 48000,
     "https://www.wonkette.com": 47000,
     "https://www.ettingermentum.news": 40000,
@@ -73,9 +72,11 @@
     "https://www.unpopularfront.news": 38000,
     "https://www.hamiltonnolan.com": 37000,
     "https://www.richardhanania.com": 36000,
+    "https://www.calmdownben.com": 31000,
     "https://www.captaink.us": 30000,
     "https://thefuckingnews.substack.com": 30000,
     "https://www.sashastone.com": 27000,
-    "https://www.pantsuitpoliticsshow.com": 23000
+    "https://www.pantsuitpoliticsshow.com": 23000,
+    "https://www.discourseblog.com": 22000
   }
 }
