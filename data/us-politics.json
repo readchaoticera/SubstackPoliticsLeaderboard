@@ -22,6 +22,17 @@
       "paidEstimate": 100000
     },
     {
+      "rank": 2,
+      "author": "Bari Weiss",
+      "publicationName": "The Free Press",
+      "url": "https://www.thefp.com",
+      "freeSubscribers": 0,
+      "bestsellerTier": 0,
+      "paidBadge": "—",
+      "paidDetail": "",
+      "paidEstimate": 0
+    },
+    {
       "rank": 4,
       "author": "Politibrawl",
       "publicationName": "PolitiBrawl",
@@ -42,6 +53,17 @@
       "paidBadge": "10K+",
       "paidDetail": "Tens of thousands of paid subscribers",
       "paidEstimate": 10000
+    },
+    {
+      "rank": 6,
+      "author": "Mike Nellis",
+      "publicationName": "Endless Urgency with Mike Nellis",
+      "url": "https://endlessurgency.com",
+      "freeSubscribers": 0,
+      "bestsellerTier": 2,
+      "paidBadge": "1K+",
+      "paidDetail": "",
+      "paidEstimate": 1000
     },
     {
       "rank": 5,
@@ -2737,28 +2759,6 @@
       "paidBadge": "1K+",
       "paidDetail": "Thousands of paid subscribers",
       "paidEstimate": 1000
-    },
-    {
-      "rank": null,
-      "author": "Michael de Adder",
-      "publicationName": "THE deEP STATE : The political artwork of Michael de Adder",
-      "url": "https://deadder.substack.com",
-      "freeSubscribers": 22000,
-      "bestsellerTier": 2,
-      "paidBadge": "1K+",
-      "paidDetail": "Thousands of paid subscribers",
-      "paidEstimate": 1000
-    },
-    {
-      "rank": null,
-      "author": "Michael Tracey",
-      "publicationName": "Michael Tracey",
-      "url": "https://www.mtracey.net",
-      "freeSubscribers": 21000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
     }
   ]
 }

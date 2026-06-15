@@ -11,6 +11,17 @@
   },
   "publications": [
     {
+      "rank": 4,
+      "author": "Andrew Tate",
+      "publicationName": "Andrew Tate",
+      "url": "https://substack.cobratate.com",
+      "freeSubscribers": 0,
+      "bestsellerTier": 1,
+      "paidBadge": "100+",
+      "paidDetail": "",
+      "paidEstimate": 100
+    },
+    {
       "rank": 1,
       "author": "Aaron Parnas",
       "publicationName": "The Parnas Perspective",
@@ -2743,17 +2754,6 @@
       "author": "Leah Sottile",
       "publicationName": "The Truth Does Not Change According to Our Ability to Stomach It",
       "url": "https://leahsottile.substack.com",
-      "freeSubscribers": 5000,
-      "bestsellerTier": 1,
-      "paidBadge": "100+",
-      "paidDetail": "Hundreds of paid subscribers",
-      "paidEstimate": 100
-    },
-    {
-      "rank": null,
-      "author": "Shell Game",
-      "publicationName": "Shell Game",
-      "url": "https://www.shellgame.co",
       "freeSubscribers": 5000,
       "bestsellerTier": 1,
       "paidBadge": "100+",
