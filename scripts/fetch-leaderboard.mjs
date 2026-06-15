@@ -26,7 +26,7 @@
  *   node scripts/fetch-leaderboard.mjs us-politics
  */
 
-import { writeFile, mkdir } from "node:fs/promises";
+import { writeFile, mkdir, readFile } from "node:fs/promises";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -197,6 +197,21 @@ function normKey(u) {
     .replace(/\/+$/, "");
 }
 
+// Manual total-subscriber overrides (so publications with hidden counts but a
+// manual estimate, e.g. The Free Press, aren't cut by the top-N-by-total slice).
+async function loadOverrideTotals() {
+  try {
+    const j = JSON.parse(await readFile(resolve(DATA_DIR, "overrides.json"), "utf8"));
+    const m = {};
+    for (const [u, v] of Object.entries(j.overrides || {})) {
+      if (typeof v.totalSubscribers === "number") m[normKey(u)] = v.totalSubscribers;
+    }
+    return m;
+  } catch {
+    return {};
+  }
+}
+
 // Page through one ranking feed (type = "all" | "paid" | ...) up to `limit`.
 async function fetchFeed(categoryId, type, limit) {
   const collected = [];
@@ -259,9 +274,13 @@ async function fetchCategory({ slug, label, match }, limit = DEFAULT_LIMIT) {
     }
   }
 
-  // Keep the top N by total subscribers (additions only stay if they make the cut).
+  // Keep the top N by total subscribers (additions only stay if they make the
+  // cut). Manual total overrides count toward the ranking so hidden-count
+  // publications with an estimate (e.g. The Free Press) are retained.
+  const ovTotals = await loadOverrideTotals();
+  const eff = (p) => ovTotals[normKey(p.url)] ?? (p.freeSubscribers || 0);
   const collected = [...byKey.values()]
-    .sort((a, b) => (b.freeSubscribers || 0) - (a.freeSubscribers || 0))
+    .sort((a, b) => eff(b) - eff(a))
     .slice(0, Number.isFinite(limit) ? limit : byKey.size);
   process.stdout.write(
     `   merged ${added} bestseller addition(s); kept top ${collected.length} by total subs\n`
