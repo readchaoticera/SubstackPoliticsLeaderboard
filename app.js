@@ -270,6 +270,9 @@
         if (typeof ov.totalSubscribers === "number") p.freeSubscribers = ov.totalSubscribers;
         p.totalEstimated = !!ov.estimated;
         if (ov.displayUrl) p.linkUrl = ov.displayUrl;
+        if (ov.paidBadge) p.paidBadge = ov.paidBadge;
+        if (typeof ov.paidEstimate === "number") p.paidEstimate = ov.paidEstimate;
+        if (typeof ov.paidTier === "number") p.bestsellerTier = ov.paidTier;
       }
       // 1-year growth = current total minus baseline (only when both are known).
       const base = state.baselines && state.baselines[leanKey(p.url)];
