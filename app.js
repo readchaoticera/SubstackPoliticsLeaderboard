@@ -8,6 +8,10 @@
     news: "data/news.json",
   };
 
+  const DISPLAY_LIMIT = 100; // show only the top N per category by total subs
+
+
+
   // Subjective partisan-lean buckets (data/lean.json maps URL -> key).
   const LEAN_META = {
     left: { label: "Left", cls: "lean-left", full: "Left-leaning, Progressive, or Democrat" },
@@ -125,27 +129,28 @@
   }
 
   function render() {
-    const list = currentList()
+    // Display only the top N publications by total subscribers in each category.
+    const top = currentList()
+      .slice()
+      .sort((a, b) => (b.freeSubscribers || 0) - (a.freeSubscribers || 0))
+      .slice(0, DISPLAY_LIMIT);
+    const list = top
       .filter((p) => {
         if (!state.filter) return true;
         const leanLabel = (LEAN_META[p.lean] || {}).label || "";
         const hay = `${p.author} ${p.publicationName} ${leanLabel}`.toLowerCase();
         return hay.includes(state.filter);
       })
-      .slice()
       .sort(compare);
 
     els.rows.innerHTML = list
       .map((p) => {
-        const rankClass = p.rank != null && p.rank <= 3 ? `rank rank-${p.rank}` : "rank";
-        const rankCell = p.rank == null ? '<span class="na">N/A</span>' : `<span class="${rankClass}">${p.rank}</span>`;
         const linkUrl = p.linkUrl || p.url;
         const host = hostFromUrl(linkUrl);
         const link = linkUrl
           ? `<a class="pub-link" href="${escapeHTML(linkUrl)}" target="_blank" rel="noopener">${escapeHTML(host)}</a>`
           : '<span class="na">N/A</span>';
         return `<tr>
-          <td class="num" data-label="Substack Rank">${rankCell}</td>
           <td data-label="Author">${escapeHTML(p.author)}</td>
           <td data-label="Publication" class="pub-name">${escapeHTML(p.publicationName)}</td>
           <td data-label="Lean">${leanHTML(p)}</td>
@@ -154,6 +159,7 @@
           <td class="num" data-label="Total Subs">${totalSubsHTML(p)}</td>
           <td class="num" data-label="1-Yr Growth">${growthHTML(p)}</td>
         </tr>`;
+        // (Substack Rank column removed; table shows top 100 by total subs)
       })
       .join("");
 

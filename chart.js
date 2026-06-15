@@ -44,17 +44,26 @@
     if (ovDoc && ovDoc.overrides)
       for (const [u, v] of Object.entries(ovDoc.overrides)) overrides[leanKey(u)] = v;
 
+    const DISPLAY_LIMIT = 100; // top N per category by total subs (matches the table)
     const seen = new Set();
     const items = [];
     for (const doc of [us, news]) {
       if (!doc || !Array.isArray(doc.publications)) continue;
-      for (const p of doc.publications) {
-        const k = leanKey(p.url);
+      // Resolve each publication's effective total (with overrides), then take
+      // the top N by total subs for this category before merging.
+      const ranked = doc.publications
+        .map((p) => {
+          const k = leanKey(p.url);
+          const ov = overrides[k];
+          const total =
+            ov && typeof ov.totalSubscribers === "number" ? ov.totalSubscribers : p.freeSubscribers || 0;
+          return { p, k, total, ov };
+        })
+        .sort((a, b) => b.total - a.total)
+        .slice(0, DISPLAY_LIMIT);
+      for (const { p, k, total, ov } of ranked) {
         if (seen.has(k)) continue; // dedupe publications that appear in both lists
         seen.add(k);
-        let total = p.freeSubscribers || 0;
-        const ov = overrides[k];
-        if (ov && typeof ov.totalSubscribers === "number") total = ov.totalSubscribers;
         if (total <= 0) continue; // can't size hidden counts
         items.push({
           name: String(p.publicationName || "").trim(),
