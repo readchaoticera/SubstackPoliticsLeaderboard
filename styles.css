@@ -234,6 +234,21 @@ main {
 }
 .search:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
 .meta { font-size: 0.8rem; color: var(--ink-soft); }
+.export-btn {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--ink);
+  background: var(--paper-card);
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+.export-btn:hover { border-color: var(--accent); color: var(--accent); }
+.export-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
 
 /* ---------- Banner ---------- */
 .banner {
