@@ -29,6 +29,7 @@
     sortKey: "freeSubscribers", // default: Total Subs
     sortDir: -1, // largest first
     filter: "",
+    visible: [], // rows currently shown (after filter + sort), for CSV export
   };
 
   const els = {
@@ -37,6 +38,7 @@
     meta: document.getElementById("meta"),
     banner: document.getElementById("banner"),
     search: document.getElementById("search"),
+    export: document.getElementById("export"),
     tabs: Array.from(document.querySelectorAll(".tab")),
     headers: Array.from(document.querySelectorAll("th.sortable")),
   };
@@ -143,6 +145,8 @@
       })
       .sort(compare);
 
+    state.visible = list;
+
     els.rows.innerHTML = list
       .map((p) => {
         const linkUrl = p.linkUrl || p.url;
@@ -184,6 +188,61 @@
       }
     }
     postHeight();
+  }
+
+  // ---------- CSV export ----------
+  // Wrap a value for CSV: stringify, double internal quotes, and quote when needed.
+  function csvCell(value) {
+    const s = value == null ? "" : String(value);
+    return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+  }
+
+  function exportCSV() {
+    const rows = state.visible;
+    if (!rows.length) return;
+    const headers = [
+      "Author",
+      "Publication",
+      "Lean",
+      "URL",
+      "Paid Subs (est.)",
+      "Total Subs",
+      "1-Yr Growth",
+    ];
+    const lines = [headers.map(csvCell).join(",")];
+    rows.forEach((p) => {
+      const leanLabel = (LEAN_META[p.lean] || LEAN_META.unrated).label;
+      const paid = p.paidBadge && p.paidBadge !== "—" ? p.paidBadge : "N/A";
+      const total = p.freeSubscribers > 0 ? p.freeSubscribers : "N/A";
+      const growth = p.growth == null ? "N/A" : p.growth;
+      lines.push(
+        [
+          p.author,
+          p.publicationName,
+          leanLabel,
+          p.linkUrl || p.url || "",
+          paid,
+          total,
+          growth,
+        ]
+          .map(csvCell)
+          .join(",")
+      );
+    });
+
+    // Prepend a BOM so Excel reads UTF-8 correctly.
+    const blob = new Blob(["﻿" + lines.join("\r\n")], {
+      type: "text/csv;charset=utf-8;",
+    });
+    const stamp = new Date().toISOString().slice(0, 10);
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `chaotic-era-substack-${state.category}-${stamp}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
   }
 
   // Report our document height to a parent frame (for auto-resizing embeds).
@@ -326,6 +385,7 @@
       state.filter = e.target.value.trim().toLowerCase();
       render();
     });
+    if (els.export) els.export.addEventListener("click", exportCSV);
     updateHeaderIndicators();
     selectCategory(state.category);
 
