@@ -25,7 +25,8 @@
     data: {}, // slug -> parsed json
     leans: null, // normalized url -> lean key
     overrides: null, // normalized url -> manual data override
-    baselines: null, // normalized url -> total subs on the baseline date
+    baselines: null, // normalized url -> total subs on the 1-year baseline date (Jun 2025)
+    baselines6: null, // normalized url -> total subs on the 6-month baseline date (Jun 2026)
     sortKey: "freeSubscribers", // default: Total Subs
     sortDir: -1, // largest first
     filter: "",
@@ -45,11 +46,11 @@
 
   const NF = new Intl.NumberFormat("en-US");
 
-  function growthHTML(p) {
-    if (p.growth == null) return '<span class="na">N/A</span>';
-    const sign = p.growth > 0 ? "+" : p.growth < 0 ? "−" : "";
-    const cls = p.growth > 0 ? "growth-up" : p.growth < 0 ? "growth-down" : "growth-flat";
-    return `<span class="growth ${cls}" title="${sign}${NF.format(Math.abs(p.growth))} since Jun 10, 2025">${sign}${abbrev(Math.abs(p.growth))}</span>`;
+  function growthHTML(value, since) {
+    if (value == null) return '<span class="na">N/A</span>';
+    const sign = value > 0 ? "+" : value < 0 ? "−" : "";
+    const cls = value > 0 ? "growth-up" : value < 0 ? "growth-down" : "growth-flat";
+    return `<span class="growth ${cls}" title="${sign}${NF.format(Math.abs(value))} since ${since}">${sign}${abbrev(Math.abs(value))}</span>`;
   }
 
   function abbrev(n) {
@@ -110,7 +111,7 @@
   function compare(a, b) {
     const k = state.sortKey;
     // Growth & Substack Rank: rows without a value (N/A) always sort to the bottom.
-    if (k === "growth" || k === "rank") {
+    if (k === "growth" || k === "growth6" || k === "rank") {
       const an = a[k] == null;
       const bn = b[k] == null;
       if (an && bn) return 0;
@@ -161,7 +162,8 @@
           <td data-label="URL">${link}</td>
           <td class="num" data-label="Paid Subs">${paidBadgeHTML(p)}</td>
           <td class="num" data-label="Total Subs">${totalSubsHTML(p)}</td>
-          <td class="num" data-label="1-Yr Growth">${growthHTML(p)}</td>
+          <td class="num" data-label="6-Mo Growth">${growthHTML(p.growth6, "Jun 15, 2026")}</td>
+          <td class="num" data-label="1-Yr Growth">${growthHTML(p.growth, "Jun 10, 2025")}</td>
         </tr>`;
         // (Substack Rank column removed; table shows top 100 by total subs)
       })
@@ -207,6 +209,7 @@
       "URL",
       "Paid Subs (est.)",
       "Total Subs",
+      "6-Mo Growth",
       "1-Yr Growth",
     ];
     const lines = [headers.map(csvCell).join(",")];
@@ -215,6 +218,7 @@
       const paid = p.paidBadge && p.paidBadge !== "—" ? p.paidBadge : "N/A";
       const total = p.freeSubscribers > 0 ? p.freeSubscribers : "N/A";
       const growth = p.growth == null ? "N/A" : p.growth;
+      const growth6 = p.growth6 == null ? "N/A" : p.growth6;
       lines.push(
         [
           p.author,
@@ -223,6 +227,7 @@
           p.linkUrl || p.url || "",
           paid,
           total,
+          growth6,
           growth,
         ]
           .map(csvCell)
@@ -323,7 +328,23 @@
         }
       }
     } catch {
-      /* no baseline file -> growth shows N/A everywhere */
+      /* no baseline file -> 1-yr growth shows N/A everywhere */
+    }
+  }
+
+  async function loadBaselines6() {
+    if (state.baselines6) return;
+    state.baselines6 = {};
+    try {
+      const res = await fetch("data/baseline-6mo.json", { cache: "no-store" });
+      if (res.ok) {
+        const json = await res.json();
+        for (const [url, val] of Object.entries(json.baselines || {})) {
+          state.baselines6[leanKey(url)] = val;
+        }
+      }
+    } catch {
+      /* no 6-month baseline file -> 6-mo growth shows N/A everywhere */
     }
   }
 
@@ -340,9 +361,11 @@
         if (typeof ov.paidEstimate === "number") p.paidEstimate = ov.paidEstimate;
         if (typeof ov.paidTier === "number") p.bestsellerTier = ov.paidTier;
       }
-      // 1-year growth = current total minus baseline (only when both are known).
+      // Growth = current total minus baseline (only when both are known).
       const base = state.baselines && state.baselines[leanKey(p.url)];
       p.growth = p.freeSubscribers > 0 && typeof base === "number" ? p.freeSubscribers - base : null;
+      const base6 = state.baselines6 && state.baselines6[leanKey(p.url)];
+      p.growth6 = p.freeSubscribers > 0 && typeof base6 === "number" ? p.freeSubscribers - base6 : null;
     });
   }
 
@@ -369,7 +392,7 @@
   async function selectCategory(slug) {
     state.category = slug;
     els.tabs.forEach((t) => t.classList.toggle("is-active", t.dataset.category === slug));
-    await Promise.all([loadCategory(slug), loadLeans(), loadOverrides(), loadBaselines()]);
+    await Promise.all([loadCategory(slug), loadLeans(), loadOverrides(), loadBaselines(), loadBaselines6()]);
     enrich(state.data[slug]);
     render();
   }
