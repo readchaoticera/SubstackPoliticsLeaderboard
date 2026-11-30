@@ -345,6 +345,8 @@ tbody tr:hover { background: #f4f9ff; }
 .lean-unrated { background: transparent; color: #9aa6b2; border-color: #e6ecf3; }
 
 .empty { padding: 28px 16px; text-align: center; color: var(--ink-soft); }
+.data-asof { margin: 0 0 10px; font-size: 0.82rem; color: var(--ink-soft); }
+.data-asof strong { color: inherit; font-weight: 600; }
 
 /* ---------- Methodology ---------- */
 .methodology {
